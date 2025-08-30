@@ -260,7 +260,7 @@ function initScrollAnimations() {
     }, observerOptions);
     
     // Observe elements for animation
-    const animatedElements = document.querySelectorAll('.skill-category, .project-card, .about-text, .contact-info');
+    const animatedElements = document.querySelectorAll('.skill-category, .project-card, .about-text, .contact-info, .experience-card');
     
     animatedElements.forEach(el => {
         el.style.opacity = '0';
